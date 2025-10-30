@@ -1,0 +1,53 @@
+Auth: register / Login
+
+api register: http://127.0.0.1:8000/api/register
+
+{
+  "name": "Admin",
+  "email": "admin@gmail.com",
+  "password": "123456"
+}
+
+api login: http://127.0.0.1:8000/api/login
+
+{
+  "email": "admin@gmail.com",
+  "password": "123456"
+}
+
+_______________________
+
+Category Testing api
+
+Store api: http://127.0.0.1:8000/api/news-categories/store
+
+{
+  "name": "Tech",
+  "description": "All about sport news"
+}
+
+Update api: http://127.0.0.1:8000/api/news-categories/update/1
+
+{
+  "name": "Tech Updated",
+  "description": "All about sport news Updated"
+}
+
+Get api: http://127.0.0.1:8000/api/news-categories
+Show api: http://127.0.0.1:8000/api/news-categories/1
+Delete api: http://127.0.0.1:8000/api/news-categories/destroy/1
+
+_________________________
+
+Article Api Testing
+
+Store api: http://127.0.0.1:8000/api/news-articles/store
+
+=> body => form-data
+{
+  "title": "React 19 Released 2",
+  "content": "React 19 introduces exciting new features......",
+  "category_id": "1",
+  "author_id": "1",
+  "image": file_image
+}

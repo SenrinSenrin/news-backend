@@ -24,6 +24,11 @@ class User extends Authenticatable
         'password',
     ];
 
+    public function articles()
+    {
+        return $this->hasMany(NewsArticle::class, 'author_id');
+    }
+
     /**
      * The attributes that should be hidden for serialization.
      *
